@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Database
+db.sqlite3
+*.sql
+
+# Private resume files
+media/
+test_resume.docx
+test_resume.pdf
+downloaded_resume.docx
+
+# Generated reports
+smarthire_analytics.png
+
+# React and Node.js
+node_modules/
+dist/
+build/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+/frontend/src/assets/hero.png
